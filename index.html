@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Website Pembelajaran</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Slab:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <h1>Portal Ushul Fiqih</h1>
+            <p>Ahlan wa Sahlan ! Silakan pilih role Anda</p>
+            
+            <!-- Pilihan Role -->
+            <div id="role-selection" class="role-buttons">
+                <button onclick="showLoginForm('guru')" class="btn btn-primary">Login sebagai Guru</button>
+                <button onclick="showLoginForm('murid')" class="btn btn-secondary">Login sebagai Murid</button>
+            </div>
+            
+            <!-- Form Login (hidden by default) -->
+            <form id="login-form" style="display: none;">
+                <h2 id="role-title">Login</h2>
+                
+                <div class="form-group">
+                    <label for="nama">Nama</label>
+                    <input type="text" id="nama" name="nama" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Login</button>
+                <button type="button" onclick="backToRoleSelection()" class="btn btn-secondary">Kembali</button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
